@@ -10,3 +10,16 @@ This page consists of a table format with six cars displaying. As a background w
 ## Subscription
 This is the most important page on the website and the most active one also. Users can add information that can be saved in our database. If the user wishes to deleted it, they are able to delete it too.
 
+1. We ask users details such as name and description.
+2. Once user entered details and clicked subscribed, details are saved and can be viewed on our listings page.
+
+## Listings
+Here we show and display our customers details in orderly way
+1. Once user entered details on the subscription page and clicked subscribe, they can view their details here.
+2. Users can view and delete their input from subscription page.
+3. Our database either way will be updated.
+
+## Contact
+
+
+
