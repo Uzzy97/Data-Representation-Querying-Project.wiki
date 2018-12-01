@@ -1,0 +1,1 @@
+The homepage consists of a beautiful layout and colour combination. The navigation menu has a background image. Within the homepage in the body, we have a single image. Under the image we have a table with three sample cars. On click, it will lead you to their official site.
