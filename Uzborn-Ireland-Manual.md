@@ -32,6 +32,3 @@ Here we show and display our customers details in orderly way
 ## Contact
 ![](https://github.com/Uzzy97/Data-Representation-Querying-Project/blob/master/src/assets/images/contacts.PNG)
 ![](https://github.com/Uzzy97/Data-Representation-Querying-Project/blob/master/src/assets/images/thankyou.PNG)
-
-
-
